@@ -14,3 +14,6 @@ The main objective of the Soccer Records System is to provide information about 
 4. Class diagram 
 5. Tool and framework
 
+Introduction
+---
+
