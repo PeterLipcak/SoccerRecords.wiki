@@ -16,5 +16,8 @@ The main objective of the Soccer Records System is to provide information about 
 
 Introduction
 ----------------
+In today’s world, soccer has become the world’s biggest sport industry by making highly profit from selling tickets, providing television program and advertising. The information about players, teams and a match between each club in a particular league is very important for people to analyst and watch a live game. This Soccer Records system will display information about the match between clubs including date, place, result, players and team statistics.
 
+Scope of the project
+---------------
 
