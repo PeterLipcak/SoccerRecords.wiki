@@ -20,9 +20,4 @@ In today’s world, soccer has become the world’s biggest sport industry by ma
 
 Scope of the system
 ---------------
-The scope of this system is to provide information about:
-* Particular date and time of the match.
-* The place of the match.
-* The result of the match.
-* The report about team statistics in the specific league in particular session.
-* The report about a player in the particular team in a session 
+The scope of this system is to keep track of soccer teams, their players, information about the matches, and the match result.
