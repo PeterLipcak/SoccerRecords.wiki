@@ -21,3 +21,12 @@ In today’s world, soccer has become the world’s biggest sport industry by ma
 Scope of the system
 ---------------
 The scope of this system is to keep track of soccer teams, their players, information about the matches, and the match result.
+
+Use Case Diagram
+---------------
+
+
+Class Diagram
+---------------
+
+![Class Diagram](https://api.genmymodel.com/projects/_vijegJVfEeaV_aDVlbMpKg/diagrams/_vil6wpVfEeaV_aDVlbMpKg/jpeg)
